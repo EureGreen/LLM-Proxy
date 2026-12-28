@@ -7,7 +7,7 @@ import os
 app = FastAPI()
 
 HELI_BASE_URL = "https://getheli.ru/v1"
-HELI_MODEL = "thinkingmachines/inkling-2-mini"
+HELI_MODEL = "google/gemma-4-26b-a4b-it:free"
 
 
 class AskRequest(BaseModel):
