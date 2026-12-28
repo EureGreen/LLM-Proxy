@@ -7,7 +7,7 @@ import os
 app = FastAPI()
 
 HELI_BASE_URL = "https://openrouter.ai/api/v1"
-HELI_MODEL = "deepseek/deepseek-r1:free"
+HELI_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
 
 
 class AskRequest(BaseModel):
