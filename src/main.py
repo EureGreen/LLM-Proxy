@@ -6,8 +6,8 @@ import os
 
 app = FastAPI()
 
-HELI_BASE_URL = "https://getheli.ru/v1"
-HELI_MODEL = "prime-intellect/intellect-4:free"
+HELI_BASE_URL = "https://openrouter.ai/api/v1"
+HELI_MODEL = "deepseek/deepseek-r1:free"
 
 
 class AskRequest(BaseModel):
