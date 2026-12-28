@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+
 [project]
 name = "llm-proxy"
 version = "0.1.0"
